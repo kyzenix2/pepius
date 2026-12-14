@@ -1,6 +1,6 @@
 /* Pepius Maximus ($PEPIUS) site config */
 const CONTRACT_ADDRESS = '0xE8E7BdF6994ce3F5B0D9bf8b3b58ADAA5B449759';
-const X_URL = '';
+const X_URL = 'https://x.com/pepius_meme';
 const TELEGRAM_URL = '';
 
 const LINKS = {
